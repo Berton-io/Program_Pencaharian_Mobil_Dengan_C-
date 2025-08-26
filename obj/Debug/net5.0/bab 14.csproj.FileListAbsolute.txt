@@ -1,0 +1,32 @@
+D:\coding\dasar-dasar c#\bab 14\bin\Debug\net5.0\bab 14.exe
+D:\coding\dasar-dasar c#\bab 14\bin\Debug\net5.0\bab 14.deps.json
+D:\coding\dasar-dasar c#\bab 14\bin\Debug\net5.0\bab 14.runtimeconfig.json
+D:\coding\dasar-dasar c#\bab 14\bin\Debug\net5.0\bab 14.runtimeconfig.dev.json
+D:\coding\dasar-dasar c#\bab 14\bin\Debug\net5.0\bab 14.dll
+D:\coding\dasar-dasar c#\bab 14\bin\Debug\net5.0\ref\bab 14.dll
+D:\coding\dasar-dasar c#\bab 14\bin\Debug\net5.0\bab 14.pdb
+D:\coding\dasar-dasar c#\bab 14\obj\Debug\net5.0\bab 14.csproj.AssemblyReference.cache
+D:\coding\dasar-dasar c#\bab 14\obj\Debug\net5.0\bab 14.GeneratedMSBuildEditorConfig.editorconfig
+D:\coding\dasar-dasar c#\bab 14\obj\Debug\net5.0\bab 14.AssemblyInfoInputs.cache
+D:\coding\dasar-dasar c#\bab 14\obj\Debug\net5.0\bab 14.AssemblyInfo.cs
+D:\coding\dasar-dasar c#\bab 14\obj\Debug\net5.0\bab 14.csproj.CoreCompileInputs.cache
+D:\coding\dasar-dasar c#\bab 14\obj\Debug\net5.0\bab 14.dll
+D:\coding\dasar-dasar c#\bab 14\obj\Debug\net5.0\ref\bab 14.dll
+D:\coding\dasar-dasar c#\bab 14\obj\Debug\net5.0\bab 14.pdb
+D:\coding\dasar-dasar c#\bab 14\obj\Debug\net5.0\bab 14.genruntimeconfig.cache
+D:\coding\pemograman database pencarian merk mobil\bin\Debug\net5.0\bab 14.exe
+D:\coding\pemograman database pencarian merk mobil\bin\Debug\net5.0\bab 14.deps.json
+D:\coding\pemograman database pencarian merk mobil\bin\Debug\net5.0\bab 14.runtimeconfig.json
+D:\coding\pemograman database pencarian merk mobil\bin\Debug\net5.0\bab 14.runtimeconfig.dev.json
+D:\coding\pemograman database pencarian merk mobil\bin\Debug\net5.0\bab 14.dll
+D:\coding\pemograman database pencarian merk mobil\bin\Debug\net5.0\ref\bab 14.dll
+D:\coding\pemograman database pencarian merk mobil\bin\Debug\net5.0\bab 14.pdb
+D:\coding\pemograman database pencarian merk mobil\obj\Debug\net5.0\bab 14.csproj.AssemblyReference.cache
+D:\coding\pemograman database pencarian merk mobil\obj\Debug\net5.0\bab 14.GeneratedMSBuildEditorConfig.editorconfig
+D:\coding\pemograman database pencarian merk mobil\obj\Debug\net5.0\bab 14.AssemblyInfoInputs.cache
+D:\coding\pemograman database pencarian merk mobil\obj\Debug\net5.0\bab 14.AssemblyInfo.cs
+D:\coding\pemograman database pencarian merk mobil\obj\Debug\net5.0\bab 14.csproj.CoreCompileInputs.cache
+D:\coding\pemograman database pencarian merk mobil\obj\Debug\net5.0\bab 14.dll
+D:\coding\pemograman database pencarian merk mobil\obj\Debug\net5.0\ref\bab 14.dll
+D:\coding\pemograman database pencarian merk mobil\obj\Debug\net5.0\bab 14.pdb
+D:\coding\pemograman database pencarian merk mobil\obj\Debug\net5.0\bab 14.genruntimeconfig.cache
